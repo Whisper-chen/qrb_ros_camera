@@ -8,5 +8,5 @@ Standards-Version: 3.9.2
 
 Package: ros-lyrical-qrb-camera
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, qcom-camera-server
+Depends: ${shlibs:Depends}, ${misc:Depends}, libqmmf-common1, qti-camera-server
 Description: Qualcomm Robotics Camera Interface
