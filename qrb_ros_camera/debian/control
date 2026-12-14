@@ -1,0 +1,12 @@
+Source: ros-lyrical-qrb-ros-camera
+Section: misc
+Priority: optional
+Maintainer: Zhanye Lin <zhanlin@qti.qualcomm.com>
+Build-Depends: debhelper-compat(=13), libyaml-cpp-dev, pkgconf, libqmmf-dev, ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-qrb-camera, ros-lyrical-qrb-ros-transport-image-type, ros-lyrical-rclcpp, ros-lyrical-rclcpp-components, ros-lyrical-sensor-msgs
+Homepage: https://github.com/qualcomm-qrb-ros/qrb_ros_camera
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-qrb-ros-camera
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libyaml-cpp-dev, ros-lyrical-qrb-camera, ros-lyrical-qrb-ros-transport-image-type, ros-lyrical-rclcpp, ros-lyrical-rclcpp-components, ros-lyrical-sensor-msgs
+Description: camera ros2node

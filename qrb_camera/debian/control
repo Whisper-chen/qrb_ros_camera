@@ -1,0 +1,12 @@
+Source: ros-lyrical-qrb-camera
+Section: misc
+Priority: optional
+Maintainer: Zhanye Lin <zhanlin@qti.qualcomm.com>
+Build-Depends: debhelper-compat(=13), ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, pkgconf, qcom-syslog-plumber-dev, libqmmf-dev
+Homepage: https://github.com/qualcomm-qrb-ros/qrb_ros_camera
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-qrb-camera
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libqmmf1, qcom-camera-server
+Description: Qualcomm Robotics Camera Interface
